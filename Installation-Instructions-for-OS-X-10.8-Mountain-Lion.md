@@ -1,5 +1,4 @@
-This guide has been written for OS X 10.8 Mountain Lion, however the instructions will also work for Lion.  They should also work on OS X 10.6 Snow Leopard as well, but this has not been verified.
----
+**This guide has been written for OS X 10.8 Mountain Lion, however the instructions will also work for Lion.  They should also work on OS X 10.6 Snow Leopard as well, but this has not been verified.**
 
 ## A: Pre-Requisites  
   
