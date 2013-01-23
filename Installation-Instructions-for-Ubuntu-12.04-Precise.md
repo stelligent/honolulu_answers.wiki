@@ -26,10 +26,12 @@ To setup some example data:
   * `sudo apt-get install libpq-dev`
 * sqlite3
   * `sudo apt-get install sqlite3 libsqlite3-dev`
+* memcached
+  * sudo apt-get install memcached libsasl2-2
 
 One-liner for the brave:
 
-    sudo apt-get install libxslt1-dev libxml2-dev libqt4-dev libqtwebkit-dev g++ libpq-dev sqlite3 libsqlite3-dev
+    sudo apt-get install libxslt1-dev libxml2-dev libqt4-dev libqtwebkit-dev g++ libpq-dev sqlite3 libsqlite3-dev memcached libsasl2-2
 
 ## Configuration
 
