@@ -67,8 +67,7 @@ github account, giving you write access so you can 'git push'.
   10. Type "foreman run rake db:seed"[6] to seed the database with some sample articles
   11. Type: "foreman run rails s" to start the server 
 
-### Step 3: Launch site in browser -[ ](http://localhost:3000/)[http://localho
-st:3000/articles](http://localhost:3000/articles)
+### Step 3: Launch site in browser - [http://localhost:3000/articles](http://localhost:3000/articles)
 
   1. Refresh the page if it doesn't connect at first  
   
