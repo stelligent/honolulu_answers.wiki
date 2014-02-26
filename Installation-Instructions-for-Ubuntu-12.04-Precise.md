@@ -1,6 +1,12 @@
 ## Installation
 
-**You need bundler 1.2 or higher in order to successfully run `bundle install`**
+**You need bundler 1.2 or higher in order to successfully run `bundle install`**. If you don't have it, simply run the following command from the terminal:
+
+
+    $ sudo apt-get install ruby-bundler
+
+
+From the root of the sources run the following commands:
 
 
     $ bundle install
@@ -10,6 +16,8 @@
 
 
 To setup some example data:
+
+
     $ rake db:seed
     $ rake db:seed 
 
