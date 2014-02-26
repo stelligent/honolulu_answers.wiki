@@ -1,10 +1,20 @@
 ## Installation
 
-**You need bundler 1.2 or higher in order to successfully run `bundle install`**. If you don't have it, simply run the following command from the terminal:
+First, you need to clone the sources, so you need GIT. If you don't have it, run the following command in the terminal to install it:
 
 
-    $ sudo apt-get install ruby-bundler
+    $ sudo apt-get install git
 
+
+After that, you need to clone the sources. For that, execute the following command from the directory you want the sources to appear in:
+
+
+    $ git clone https://github.com/codeforamerica/honolulu_answers.git
+
+
+After the command is completed, you will have a `honolulu_answers` directory in your current directory. 
+
+Also, you need bundler **1.2 or higher** in order to successfully run `bundle install`.
 
 From the root of the sources run the following commands:
 
