@@ -1,92 +1,89 @@
-## Installation
+This page describes the process of running of the development version of Honolulu Answers site on your Ubuntu 12.04. The following guide has been tested on clean virtual machine.
 
-First, you need to clone the sources, so you need GIT. If you don't have it, run the following command in the terminal to install it:
+## Setting up the environment
 
+The site is written on Ruby, so you need to set up the Ruby development environment with all the libraries (gems) necessary.
 
-    $ sudo apt-get install git
-
-
-After that, you need to clone the sources. For that, execute the following command from the directory you want the sources to appear in:
+The following commands will set them up for you:
 
 
-    $ git clone https://github.com/codeforamerica/honolulu_answers.git
+	$ sudo apt-get install ruby1.9.1-dev 								# the Ruby itself
+	$ sudo apt-get install libxslt1-dev libsasl2-dev 					# libraries needed by gems we install later
+	$ sudo apt-get install g++											# to be able to compile native part of gems
+	$ sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 	# The site is using PostgreSQL in production
+	$ sudo apt-get install sqlite3 libsqlite3-dev						# sqlite is used for testing
 
 
-After the command is completed, you will have a `honolulu_answers` directory in your current directory. 
+### Setting up the environment: PostgreSQL
 
-Also, you need bundler **1.2 or higher** in order to successfully run `bundle install`.
+[The main article](https://help.ubuntu.com/community/PostgreSQL) describes the process in detail. I used what is called 'alternative server setup there', which is useful when you don't want to connect to the PostgreSQL server from other machines.
 
-From the root of the sources run the following commands:
-
-
-    $ bundle install
-    # Fill in `config/dblogin.yml`
-    $ rake db:create
-    $ rake db:schema:load
+After PostgreSQL server is installed (see above), we can connect to it (and do something with) only by user named `postgres`. So use commands below to add yourself as a superuser for your server:
 
 
-To setup some example data:
+	$ sudo -u postgres createuser --superuser $USER
+	$ sudo -u postgres psql
+	$ postgres=# \password $USER 	# <== here I had to write my own username by hand, environment variable didn't work for me
+	$ sudo -u postgres createdb $USER
+
+To say the site how to connect to your newly set database server, you also need to copy `config/dblogin.yaml.sample` to `config/dblogin.yaml`. I also had to write my Ubuntu username with Ubuntu user password there to make it work.
+
+### Setting up the environment: variables
+
+The application expects some local variables to be initialised during start-up. To prepare them, you need to copy `.env.sample` file in the root of the sources to `.env` file:
 
 
-    $ rake db:seed
-    $ rake db:seed 
-
-### Dependencies
-
-`bundle install` will likely fail as some of the gems require native libraries to be installed on your system.  The following gems require libraries which are not included on Ubuntu 12.04 by default:
-
-* Ruby >= 1.9 compiled with `psych`, `readline`, `zlib` and `openssl`
-* nokogiri
-  * `sudo apt-get install libxslt1-dev libxml2-dev`
-* capybara-webkit
-  * `sudo apt-get install libqt4-dev libqtwebkit-dev g++`
-* pg
-  * `sudo apt-get install libpq-dev`
-* sqlite3
-  * `sudo apt-get install sqlite3 libsqlite3-dev`
-* memcached
-  * sudo apt-get install memcached libsasl2-2
-
-One-liner for the brave:
-
-    sudo apt-get install libxslt1-dev libxml2-dev libqt4-dev libqtwebkit-dev g++ libpq-dev sqlite3 libsqlite3-dev memcached libsasl2-2
-
-## Configuration
-
-### Setting up Searchify
-
-We use the [Searchify](https://addons.heroku.com/searchify) heroku addon to power the search index for honolulu answers. In order to use this in development you can either run a copy of Indextank (which is what Searchify is built on) or add the searchify addon to a heroku app, and copy the provided search api endpoint to your .env file. 
-
-Since Searchify only offer paid plans, for development you might want to check out the following free IndexTank providors and use the API key they supply: (1) [HoundSleuth](houndsleuth) (2) [IndexDen](indexden)
-
-[houndsleuth]: http://www.houndsleuth.com/
-[indexden]: http://indexden.com/
-
-### Setting up BigHugeThesaurus
-
-We use [Big Huge Thesaurus](bht) in order to enhance search queries.  In order to run this in development you will need an API key, freely available at [bht.com](bht).
-
-[bht]: http://www..com
+	$ cp .env.sample .env
 
 
-### Environment Vars
+We will edit this file later.
 
-Honolulu Answers uses Environment variables for configuration. It expects a `BHT_API_KEY`, and `SEARCHIFY_API_URL` to be set to the searchify endpoint (which can be retrived from `heroku config` once searchify is an addon for your app)
+### Setting up the environment: third-party services
 
-`foreman` is a great tool for checking your Procfile used for heroku, and running your application locally. When running `foreman start` this will load enivronment variables from `.env` if that file is found.
+Next, we need to setup keys to online services. The site uses Searchify in production, but that one only has paid plans. I used [IndexDen](http://indexden.com/) service, which allows you to index up to 15000 documents with up to 5 indexes, with unlimited number of requests. As an alternative, you can add the `searchify` addon to a Heroku app and copy the provided search API endpoint to your `.env` file (see above). You can also run a local copy of Indextank (which is what Searchify is built on), or use another free-to-pay service, for example, [HoundSleuth](http://www.houndsleuth.com/).
 
-Included in this project is an example of what the `.env` file should include. In order to use this make a copy and replace the values appropriate values for your setup.
+To use IndexDen, you need to register there and click on the `Create index` link on the upper right corner of the page. Then copy the Private URL and put it to your `.env` file, to `SEARCHIFY_API_INDEX` value. Also put the name of the index you created to the `SEARCHIFY_API_INDEX` value. All the variables already exist in the file.
 
-    $ cp .env.sample .env
+The Honolulu Answers site also uses [BigHugeThesaurus](http://words.bighugelabs.com/api.php) to enchance search queries. In order to run it in development you also need and API key. Just go by the link above and follow the instructions to receive it. After you got the key, put it to the `BHT_API_KEY` variable value in the `.env` file you have created.
 
-Now edit `.env` to set the correct url to the searchify endpoint.
+Leave all other fields in the `.env` file as they are for now. 
 
-### DB Login
+The `.env` and `config/dblogin.yaml` files are added to `.gitignore`, but you should check that twice to avoid committing of your secret keys and passwords :)
 
-Also included `config/dblogin.yml.sample` copy this file too
+### Setting up the environment: gems
 
-    $ cp config/dblogin.yml.sample config/dblogin.yml
+The last step we need to overcome is to setup the actual Ruby environment. To do so, execute the following commands from the root of the sources:
 
-Now if you need to set login credentials for your database that that are different then the default, you can do it in `config/dblogin.yml`
 
-Both `config/dblogin.yml` and `.env` are added to the `.gitignore` so changes should not be committed, dont commit passwords :)
+	$ sudo gem install bundler
+	$ sudo gem install foreman
+	$ bundle install
+
+
+If the last command is failed with yellow text, you probably miss some native dependencies (and this guide should be corrected). Just use the terminal output in couple with Google Search to figure out what dependency you need to install.
+
+### Setting up the environment: database
+
+Now we need to setup the database. Use the following command from the root of the sources to create it:
+
+
+	$ rake db:create
+	$ rake db:schema:load
+
+You can also want to set up some sample data to see how the site works. To do so, use the following command:
+
+
+	$ rake db:seed
+
+
+## Running the site
+
+After the process above is completed you can launch the site:
+
+
+	$ foreman start
+
+
+The launch process is slow enough, don't worry. Default port is 3000, it is also set in your `.env` file, so you can use the following address to connect: [http://localhost:3000](http://localhost:3000).
+
+_Please correct this Wiki page if you experience any troubles with this guide._
