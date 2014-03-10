@@ -11,7 +11,6 @@ Creating the Honolulu stack with Cloudformation
 ```
 export AWS_ACCESS_KEY_ID=YOURACCESSKEY
 export AWS_SECRET_ACCESS_KEY=YOURSECRETKEY
-export AWS_ACCT_NUMBER=YOURACCOUNTNUMBER
 ```
 
 Here's an ***example*** of what your exports might look like. Notice that your account number should *not* have hyphens or spaces:
@@ -19,7 +18,6 @@ Here's an ***example*** of what your exports might look like. Notice that your a
 ```
 export AWS_ACCESS_KEY_ID=AKIAJ3SRLadsdasdLUNHQ
 export AWS_SECRET_ACCESS_KEY=uMPEOmaZ+niixOYjjdP6afasfawfasfsQbsqSup0rb2L+Y
-export AWS_ACCT_NUMBER=999988887777
 ```
 Then, run the commands listed below:
 
