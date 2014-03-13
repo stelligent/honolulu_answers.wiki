@@ -1,8 +1,8 @@
-* Feedback
-* Reduce Cycle Time
-* Repeatability
-* Reliability
-* Scalability
+* Feedback - Any part of the software system
+* Reduce Cycle Time - between idea and software system in production
+* Repeatability - All systems are described in code
+* Reliability - Through codification and testing, systems are more reliable
+* Scalability - Using the cloud, you can scale 'infinitely'
 
 ### Infrastructure Architecture
 ![Infrastructure Architecture](https://s3.amazonaws.com/stelligent_casestudies/infrastructure_architecture_honolulu_poc.png "Infrastructure Architecture")
