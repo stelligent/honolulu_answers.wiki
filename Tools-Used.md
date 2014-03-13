@@ -7,7 +7,7 @@
 [Amazon's Relational Database Service (RDS)](https://aws.amazon.com/rds/) takes care of all the DB administration, and let's you just work with the data store. We spun up a PostgreSQL RDS instance, and then configure it to work with the Honolulu Answers Application.
 
 #### CloudFormation
-[AWS CloudFormation](https://aws.amazon.com/cloudformation/) is a service for defining your AWS infrastructure requirements in an executable JSON file. AWS CloudFormation gives developers and systems administrators an easy way to create and manage a collection of related AWS resources, provisioning and updating them in an orderly and predictable fashion.
+[AWS CloudFormation](https://aws.amazon.com/cloudformation/) is a service for defining your AWS infrastructure requirements in an executable [JSON](http://json.org/) file. AWS CloudFormation gives developers and systems administrators an easy way to create and manage a collection of related AWS resources, provisioning and updating them in an orderly and predictable fashion.
 
 ### Other Tools Used
 #### Jenkins
