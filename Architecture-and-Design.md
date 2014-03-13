@@ -1,3 +1,9 @@
+* Feedback
+* Reduce Cycle Time
+* Repeatability
+* Reliability
+* Scalability
+
 ### Infrastructure Architecture
 ![Infrastructure Architecture](https://s3.amazonaws.com/stelligent_casestudies/infrastructure_architecture_honolulu_poc.png "Infrastructure Architecture")
 
