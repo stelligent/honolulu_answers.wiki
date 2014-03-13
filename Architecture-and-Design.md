@@ -13,3 +13,7 @@
 ### Deployment Pipeline
 ![Deployment Pipeline](https://s3.amazonaws.com/stelligent_casestudies/cloud_deployment_pipeline_icons.png "Deployment Pipeline")
 
+### Continuous Delivery Assembly Line Video
+
+[Continuous Delivery Assembly Line Video](https://www.youtube.com/watch?v=SIaVsG7m8n4)
+
