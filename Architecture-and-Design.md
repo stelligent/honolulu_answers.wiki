@@ -26,3 +26,7 @@
 
 ### Continuous Delivery Patterns and Antipatterns
 [Continuous Delivery Patterns and Antipatterns](http://refcardz.dzone.com/refcardz/continuous-delivery-patterns)
+
+
+### Typical Process
+[Continuous Delivery Implementation](https://s3.amazonaws.com/stelligent_eops/stelligent_eops_process.jpg)
