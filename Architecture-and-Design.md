@@ -18,4 +18,4 @@
 [Continuous Delivery Assembly Line Video](https://www.youtube.com/watch?v=SIaVsG7m8n4)
 
 ### Continuous Delivery Patterns and Antipatterns
-![Continuous Delivery Patterns and Antipatterns](http://refcardz.dzone.com/refcardz/continuous-delivery-patterns "CD Patterns and Antipatterns")
+![Continuous Delivery Patterns and Antipatterns](http://refcardz.dzone.com/refcardz/continuous-delivery-patterns)
