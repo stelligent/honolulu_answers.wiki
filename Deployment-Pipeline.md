@@ -15,12 +15,12 @@
 Commit to your source repo
 
 ### Commit Stage
-**trigger** - Polls multiple version-control repositories (infrastructure, application code, etc.) and logs the commit hash across the repositories for use in building various system resources as part of the deployment pipeline.  
-**build** - Compile source code
-**package** - Creates a software distribution
-**store_packages** - Store the software into a repository for later use
-**unit_tests** - Run fast-running tests that don’t require access to heavyweight resources such as file systems and databases
-**static_analysis** - Run coding standards, coverage, security, duplicate, cyclomatic complexity and other fast-running static code analysis tools. Some teams incorporate thresholds into this stage to fail the build for systems that don’t meet company standards. 
+* **trigger** - Polls multiple version-control repositories (infrastructure, application code, etc.) and logs the commit hash across the repositories for use in building various system resources as part of the deployment pipeline.  
+* **build** - Compile source code
+* **package** - Creates a software distribution
+* **store_packages** - Store the software into a repository for later use
+* **unit_tests** - Run fast-running tests that don’t require access to heavyweight resources such as file systems and databases
+* **static_analysis** - Run coding standards, coverage, security, duplicate, cyclomatic complexity and other fast-running static code analysis tools. Some teams incorporate thresholds into this stage to fail the build for systems that don’t meet company standards. 
 
 ### Acceptance Stage
 **build_environments** - run infrastructure automation code to install/configure operating systems, application/web servers, etc. 
