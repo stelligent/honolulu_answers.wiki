@@ -29,7 +29,7 @@ Commit to your source repo
 * **scripted_database** - run database code to establish a small database and dataset capable of running through all longer-running tests
 * **deploy_software** - deploy the software packages (from the commit stage)
 * **integration_tests** - run automated tests that verify behavior with heavyweight resources such as database and file servers
-* **deploy_monitoring **- Apply monitoring to environment
+* **deploy_monitoring**- Apply monitoring to environment
 * **acceptance_testing** - run automated specification tests that don’t require a GUI
 * **functional_tests** - If necessary, run automated functional tests against a GUI (these tests are often brittle)
 * **system_testing** - run end-to-end automated tests across the entire system and across systems
