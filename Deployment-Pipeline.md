@@ -1,4 +1,4 @@
-# Project Setup
+### Project Setup
 * Setup Development Tools
 * Create AWS Account
 * Turn On AWS CloudTrail
@@ -14,7 +14,7 @@
 * Write build.sh to automate build and unit test process
 Commit to your source repo
 
-# Commit Stage
+### Commit Stage
 **trigger** - Polls multiple version-control repositories (infrastructure, application code, etc.) and logs the commit hash across the repositories for use in building various system resources as part of the deployment pipeline.  
 **build** - Compile source code
 **package** - Creates a software distribution
@@ -22,7 +22,7 @@ Commit to your source repo
 **unit_tests** - Run fast-running tests that don’t require access to heavyweight resources such as file systems and databases
 **static_analysis** - Run coding standards, coverage, security, duplicate, cyclomatic complexity and other fast-running static code analysis tools. Some teams incorporate thresholds into this stage to fail the build for systems that don’t meet company standards. 
 
-# Acceptance Stage
+### Acceptance Stage
 **build_environments** - run infrastructure automation code to install/configure operating systems, application/web servers, etc. 
 **configure_networking** - run infrastructure automation code to install/configure Virtual Private Cloud (VPC) and other networking resources
 **configure_database** - run infrastructure automation code to install/configure database server(s)
@@ -38,7 +38,7 @@ Commit to your source repo
 **generate_documentation - Generate all system documentation. This may include diagrams based on committed code, code documentation, etc.
 **auto_terminate_environment_acceptance** - Once the image is created in the create_images step, all environment resources are terminated.
 
-# Capacity Stage
+### Capacity Stage
 **launch_environment_capacity** - Automatically launches environment based on AMI(s) generated in the Acceptance Stage.
 **load_production_like_database** - Load a database (from versioned code) on scale and similarity to production
 **load_performance_tests** - Run automated load and performance tests against the application and environment
@@ -46,24 +46,24 @@ Commit to your source repo
 **dynamic_security_analysis** - Apply automated dynamic security analysis 
 **auto_terminate_environment_capacity** - Automatically terminate environment
 
-# Exploratory Stage
+### Exploratory Stage
 **approve_reject** - During the Exploratory Stage various stakeholders may be required to run through some verification before promoting to the next stage. Using a self-service deployment based on the image generated during the Acceptance Stage, each required stakeholder can verify system behavior. Once completed, each stakeholder will go to the CI system and click a button to Approve promotion to the next stage. Once all approvals are submitted, the pipeline automatically goes to the next stage. 
 
-# Pre-Production Stage
+### Pre-Production Stage
 **launch_environment_preprod** -  Automatically launches environment based on AMI(s) generated in the Acceptance Stage.
 **load_production_database** - Load a database with data from production. Ensure data is in synch with the production database
 **database_update** - Apply database updates - both in structure and data via versioned data scripts
 **blue_green_deployment** - Using Route 53, Elasticache, ELB, Auto Scaling and databases to switch loads between blue/green environments (production and pre-production)
 **auto_terminate_environment_preprod** - After blue/green switch and after manual verification, terminate pre-production environment
 
-# Production Stage
+### Production Stage
 **switch_dns** - Using Route 53 (or other DNS), switch the workload endpoint
 **publish_to_repo** - Publish any artifacts to repository manager
 
-# Self-Service Application
+### Self-Service Application
 **launch_environment_self_service** - Launch environment based on the AMI created during the Acceptance Stage.
 
-# Cross-Cutting (Supports all Stages)
+### Cross-Cutting (Supports all Stages)
 **aws_setup** - Setup AWS account
 **iam_setup** - Setup Identity and Access Management resources
 **dependency_management** - Establish binary repository manager and processes
