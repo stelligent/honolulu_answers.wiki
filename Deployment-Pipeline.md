@@ -35,7 +35,7 @@ Commit to your source repo
 * **system_testing** - run end-to-end automated tests across the entire system and across systems
 * **create_images** - Create Amazon Machine Images (AMIs) of the environments create in this stage.
 * **publish_artifacts** - Publish all system artifacts to a binary repository manager
-* **generate_documentation - Generate all system documentation. This may include diagrams based on committed code, code documentation, etc.
+* **generate_documentation** - Generate all system documentation. This may include diagrams based on committed code, code documentation, etc.
 * **auto_terminate_environment_acceptance** - Once the image is created in the create_images step, all environment resources are terminated.
 
 ### Capacity Stage
