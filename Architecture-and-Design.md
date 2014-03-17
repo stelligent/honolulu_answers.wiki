@@ -22,9 +22,9 @@
 
 ### Continuous Delivery Assembly Line Video
 
-[Continuous Delivery Assembly Line Video](https://www.youtube.com/watch?v=SIaVsG7m8n4)
+Click on the image below to start the 2-minute video on Continuous Delivery.
 
-[![ScreenShot](https://s3.amazonaws.com/stelligent_website/casestudies/pipeline.jpg)](https://www.youtube.com/watch?v=SIaVsG7m8n4)
+[![CD Pipeline](https://s3.amazonaws.com/stelligent_website/casestudies/pipeline.jpg)](https://www.youtube.com/watch?v=SIaVsG7m8n4)
 
 ### Continuous Delivery Patterns and Antipatterns
 [Continuous Delivery Patterns and Antipatterns](http://refcardz.dzone.com/refcardz/continuous-delivery-patterns)
