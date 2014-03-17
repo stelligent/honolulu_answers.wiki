@@ -10,9 +10,6 @@
 * Ensure minimum of AWS Business Support Plan
 * Setup cost monitoring tools 
 * Install and configure a fully coded Continuous Integration (CI) server on AWS
-* Identify your build steps and how you unit test
-* Write build.sh to automate build and unit test process
-Commit to your source repo
 
 ### Commit Stage
 * **trigger** - Polls multiple version-control repositories (infrastructure, application code, etc.) and logs the commit hash across the repositories for use in building various system resources as part of the deployment pipeline.  
