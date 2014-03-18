@@ -82,6 +82,43 @@
 1. Use Continuous Feedback Mechanisms
 1. Use Build Thresholds
 
+### "BDA"-Specific Patterns
+1. Repository
+1. Scripted Deployment
+1. Single Command
+1. Tokenize Configuration
+1. Externalize Configuration
+1. Template Verifier
+1. Headless Execution
+1. Unified Deployment
+1. Binary Integrity
+1. Disposable Environments
+1. Remote Deployment
+1. Database Upgrade
+1. Deployment Test
+1. Environment Rollback
+1. Protected Files
+1. Fail Fast
+1. 10-minute build
+1. Task-level Commit
+1. Private Build
+1. Independent Build
+1. Build Machine
+1. Scripted Database
+1. Database Versioning
+1. Database Sandbox
+1. Continuous Feedback
+1. Build Threshold
+1. Static Analysis
+1. Expeditious Build Fixes ("Stop the Line")
+1. Consistent Directories
+1. Build Pipeline
+1. Build Parallelization
+1. Categorize Tests
+1. Single Assertion
+1. Tag Build
+1. Single-Command Provisioning
+
 ### Continuous Delivery Patterns
 
 ### Cloud Delivery Patterns
