@@ -34,6 +34,54 @@
 1. Continuous
 
 ### Continuous Integration Patterns
+From *Continuous Integration: Improving Software Quality and Reducing Risk (Duvall, et al.)*
+1. Build Software at Every Change
+1. Commit Code Frequently
+1. Don't Commit Broken Code
+1. Fix Broken Builds Immediately
+1. Write Automated Developer Tests
+1. All Tests and Inspections Must Pass
+1. Run Private Builds
+1. Avoid Getting Broken Code
+1. Automate Builds
+1. Perform Single Command Builds
+1. Separate Build Scripts from Your IDE
+1. Centralize Software Assets
+1. Create a Consistent Directory Structure
+1. Fail Builds Fast
+1. Build for Any Environment
+1. Use a Dedicated Integration Build Machine
+1. Use a CI Server
+1. Run Manual Integration Builds
+1. Run Fast Builds
+1. Deployment Pipeline
+1. Parallel Builds
+1. Automate Database Integration
+1. Use a Local Database Sandbox
+1. Use a Version Control Repository to Share Database Assets
+1. Give Developers the Capability to Modify the Database
+1. Make the DBA Part of the Development Team
+1. Automate (Unit, Component, System, Functional) Tests
+1. Categorize Developer Tests
+1. Run Faster Tests First
+1. Write Tests for Defects
+1. Make Component Tests Repeatable
+1. Limit Test Cases to One Assert
+1. Measure Code Quality
+ 1. Reduce Code Complexity
+ 1. Perform Design Reviews Continuously
+ 1. Maintain Organizational Standards with Code Audits
+ 1. Reduce Duplicate Code
+ 1. Assess Code Coverage
+ 1. Evaluate Code Quality Continuously
+1. Release Working Software Any Time, Any Place
+1. Label a Repository's Assets
+1. Produce a Clean Environment
+1. Label Each Build
+1. Create Build Feedback Reports
+1. Possess Capability to Roll Back Release
+1. Use Continuous Feedback Mechanisms
+1. Use Build Thresholds
 
 ### Continuous Delivery Patterns
 
