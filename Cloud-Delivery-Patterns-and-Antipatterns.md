@@ -8,11 +8,11 @@
 
 ### Organizational Challenges
 1. Separate processes
-1. Longer cycle time
-1. Decreased stability
-1. Increased risk
+ 1. Longer cycle time
+ 1. Decreased stability
+ 1. Increased risk
 1. Separate teams
-1. Results in delayed feedback
+ 1. Results in delayed feedback
 
 ### Key Outcomes
 1. Reduce Cycle Time
