@@ -34,7 +34,6 @@
 1. Continuous
 
 ### Continuous Integration Patterns
-From *Continuous Integration: Improving Software Quality and Reducing Risk (Duvall, et al.)*
 1. Build Software at Every Change
 1. Commit Code Frequently
 1. Don't Commit Broken Code
