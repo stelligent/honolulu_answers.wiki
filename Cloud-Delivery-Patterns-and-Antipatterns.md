@@ -82,6 +82,19 @@
 1. Use Continuous Feedback Mechanisms
 1. Use Build Thresholds
 
+### CI Antipatterns
+1. Infrequent check-ins
+1. Broken builds
+1. Minimal feedback
+1. Spam feedback
+1. Slow machine
+1. Bloated build
+1. Bottleneck Commits
+1. Continuous Ignorance
+1. Scheduled Builds
+1. Works on My Machine
+1. Polluted Environment
+
 ### "BDA"-Specific Patterns
 1. Repository
 1. Scripted Deployment
