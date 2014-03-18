@@ -120,6 +120,57 @@
 1. Single-Command Provisioning
 
 ### Continuous Delivery Patterns
+1. Branch by Abstraction
+1. Configurable 3rd Party Software
+1. Configuration Catalog
+1. Mainline
+1. Merge Daily
+1. Protected Configuration
+1. Repository
+1. Short-Lived Branches
+1. Single Command Environment
+1. Single Path to Production
+1. Build Threshold
+1. Commit Often
+1. Continuous Feedback
+1. Continuous Integration
+1. Stop the Line
+1. Independent Build
+1. Visible Dashboards
+1. Automate Tests
+1. Isolate Test Data
+1. Parallel Tests
+1. Stub Systems
+1. Deployment Pipeline
+1. Value-Stream Map
+1. Common Language
+1. Externalize Configuration
+1. Fail Fast
+1. Fast Builds
+1. Scripted Deployment
+1. Unified Deployment
+1. Binary Integrity
+1. Canary Releases
+1. Blue-Green Deployments
+1. Dark Launching
+1. Rehearse Deployments
+1. Rollback Release
+1. Self-Service Deployment
+1. Automate Provisioning
+1. Behavior-Driven Monitoring
+1. Lockdown Environments
+1. Production-Like Environments
+1. Transient Environments
+1. Database Sandbox
+1. Database Upgrade
+1. Scripted Database
+1. Dependency Management
+1. Toggle Features
+1. Delivery Retrospective
+1. Cross-Functional Teams
+1. Root-Cause Analysis
+1. Decouple Database Deployment
+1. Expand/Contract Database
 
 ### Cloud Delivery Patterns
 1. Application Monitoring
