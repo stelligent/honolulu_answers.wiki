@@ -1,10 +1,10 @@
 ### Approach
-* Holistic Software Teams
- * Cross-Functional, Small    
-* Holistic Software Systems (Products/Projects/Solutions, etc.)
- * Infrastructure, Application Code, Configuration, Data
- * Networking, Storage, etc.
-* Documented, Tested, Scripted, Versioned, Continuous
+1. Holistic Software Teams
+ 1. Cross-Functional, Small    
+1. Holistic Software Systems (Products/Projects/Solutions, etc.)
+ 1. Infrastructure, Application Code, Configuration, Data
+ 1. Networking, Storage, etc.
+1. Documented, Tested, Scripted, Versioned, Continuous
 
 ### Organizational Challenges
 1. Separate processes
