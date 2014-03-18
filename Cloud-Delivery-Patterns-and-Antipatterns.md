@@ -5,6 +5,7 @@
 1. Infrastructure, Application Code, Configuration, Data
 1. Networking, Storage, etc.
 1. Tested, Scripted, Versioned, Continuous
+
 ### Organizational Challenges
 1. Separate processes
 1. Longer cycle time
@@ -12,16 +13,25 @@
 1. Increased risk
 1. Separate teams
 1. Results in delayed feedback
+
 ### Key Outcomes
 1. Reduce Cycle Time
 1. Increase speed of Feedback
 1. Increase and Maintain Stability
 1. Reduce Risks
+
 ### Roadmap
 1. Start w/ 1 pilot. Isolated. Learn. Continually Improve.
 1. Scale the teams
 1. Govern
 1. Don’t solve everything right now. Continually Improve.
+
+### 5-step checklist for any software or system resource 
+1. Document
+1. Test
+1. Script
+1. Version
+1. Continuous
 
 ### Continuous Integration Patterns
 
