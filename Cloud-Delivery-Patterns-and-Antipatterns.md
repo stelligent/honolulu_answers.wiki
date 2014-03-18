@@ -232,3 +232,9 @@
 1. User Acceptance Testing
 1. Version Everything
 1. Auto-Refresh Systems
+
+### Antipatterns
+1. Shared Keys
+1. Shared Environments
+1. GUI-driven Configuration
+1. Golden Images
