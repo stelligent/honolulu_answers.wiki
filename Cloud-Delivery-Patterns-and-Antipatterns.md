@@ -133,7 +133,6 @@
 1. Single-Command Provisioning
 
 ### Continuous Delivery Patterns
-See [Continuous Delivery Patterns and Antipatterns](http://refcardz.dzone.com/refcardz/continuous-delivery-patterns)
 1. Branch by Abstraction
 1. Configurable 3rd Party Software
 1. Configuration Catalog
