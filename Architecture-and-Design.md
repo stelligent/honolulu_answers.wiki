@@ -31,4 +31,5 @@ Click on the image below to start the 2-minute video on Continuous Delivery.
 
 
 ### Typical Process
-[Continuous Delivery Implementation](https://s3.amazonaws.com/stelligent_eops/stelligent_eops_process.jpg)
+* [Deployment Pipeline|https://github.com/stelligent/honolulu_answers/wiki/Deployment-Pipeline]
+* [Process for CD Implementation](https://s3.amazonaws.com/stelligent_eops/stelligent_eops_process.jpg)
