@@ -52,4 +52,4 @@ The CD system is run - even if no internal dependencies have changed - at least 
 * Case Study
 
 _(1)-Ideas borrowed from http://www.allthingsdistributed.com/2006/11/working_backwards.html_  
-_(2)-For the purposes of Stelligent’s CD work, a deployment pipeline is a series of staged jobs linked together into an automated workflow. If any one the jobs fails, the whole pipeline fails. Typically, a pipeline is composed of Commit, Acceptance, Capacity, Exploratory, Pre-Production and Production Stages and assumes 24/7 system availability (i.e. a legit blue/green deployment)_
+_(2)-For the purposes of Stelligent’s CD work, a [deployment pipeline](https://github.com/stelligent/honolulu_answers/wiki/Deployment-Pipeline) is a series of staged jobs linked together into an automated workflow. If any one the jobs fails, the whole pipeline fails. Typically, a pipeline is composed of Commit, Acceptance, Capacity, Exploratory, Pre-Production and Production Stages and assumes 24/7 system availability (i.e. a legit blue/green deployment)_
