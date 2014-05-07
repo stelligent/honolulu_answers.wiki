@@ -4,12 +4,20 @@
 * Turn On AWS CloudTrail
 * Turn On Programmatic Billing
 * Create IAM Users and Groups
-* Add MFA for New Users
-* Setup Version Control System
-* Ensure Admin access to account
+* Add MFA for all relevant IAM Users
+* Setup (or get access to) Version Control System
+* Ensure Admin access to AWS account for Infrastructure Developers
 * Ensure minimum of AWS Business Support Plan
 * Setup cost monitoring tools 
 * Install and configure a fully coded Continuous Integration (CI) server on AWS
+* Illustrate Architecture diagrams for: Developer-Centric, Full Infrastructure Stack, Full Software System stack (minus Infrastructure)
+* Publish Instructions for configuring CI platform
+* Ensure a single-command script to run the infrastructure tests for the creation of environment(s)
+* Setup Infrastructure Development Tools on local environment (e.g. laptop)
+* Publish instructions for setting up infrastructure development tools
+* Install and configure a fully coded Continuous Integration (CI) server on AWS
+* Single-command script for launching the CI environment
+* Single-command script to run the infrastructure tests for the CI server installation and configuration
 
 ### Commit Stage
 * **trigger** - Polls multiple version-control repositories (infrastructure, application code, etc.) and logs the commit hash across the repositories for use in building various system resources as part of the deployment pipeline.  
