@@ -80,3 +80,6 @@
 * **janitor** - Cleanup any AWS resources that have exceeded team thresholds
 * **governance** - Flag resources that violate team standards
 * **cd_scorecard** - Incorporates automated checks from AWS Trusted Advisor along with automated Cloud Delivery checks to present an overall release score
+* **instructions** for maintaining and extending the deployment pipeline
+* **diagrams** architecture diagrams for all infrastructure views (CI, Environments, Local, etc.)
+
