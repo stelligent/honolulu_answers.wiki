@@ -7,6 +7,8 @@ Before we write one line of code _(1)_, we do the following:
 * Write a _framework_ for the User Manual
 * Write a _framework_ for the "non step def" Acceptance Tests (e.g. in Cucumber)
 
+We apply a [five-step heuristic](https://www.linkedin.com/today/post/article/20140403151335-2129380-a-continuous-delivery-reference-implementation-on-amazon-web-services) to all of work as described [here](https://www.linkedin.com/today/post/article/20140403151335-2129380-a-continuous-delivery-reference-implementation-on-amazon-web-services)
+
 When we state that we have a "fully working CD system and software system in AWS", it means the following:
 
 **Step 1 - New AWS Account**  
