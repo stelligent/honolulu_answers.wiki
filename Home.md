@@ -1,4 +1,4 @@
-Welcome to the honolulu_answers wiki! _
+Welcome to the honolulu_answers wiki!
 
 Creating the Honolulu stack with Cloudformation
 
