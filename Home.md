@@ -34,7 +34,10 @@ infrastructure/build_infrastructure_cloudformation.sh
 
 # Configuring for VPC
 
-* TBD
+* After creating a instance capable of running the AWS CLU and Ruby, run this command:  
+```git clone https://github.com/stelligent/honolulu_jenkins_cookbooks.git```  
+```cd honolulu_jenkins_cookbooks```  
+```ruby create_vpc_and_jenkins.rb --help```  
 
 # Installation instructions
 
