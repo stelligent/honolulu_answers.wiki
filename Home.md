@@ -12,7 +12,7 @@ export AWS_ACCESS_KEY_ID=YOURACCESSKEY
 export AWS_SECRET_ACCESS_KEY=YOURSECRETKEY
 ```
 
-Here's an ***example*** of what your exports might look like. Notice that your account number should *not* have hyphens or spaces:
+Here's an ***example*** of what your exports might look like.
 
 ```
 export AWS_ACCESS_KEY_ID=AKIAJ3SRLadsdasdLUNHQ
