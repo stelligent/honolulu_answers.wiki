@@ -32,6 +32,10 @@ bundle install
 infrastructure/build_infrastructure_cloudformation.sh
 ```
 
+# Configuring Honolulu Answers Infrastructure and Application using VPC
+
+* TBD
+
 # Installation instructions
 
 * [Ubuntu 12.04](https://github.com/codeforamerica/honolulu_answers/wiki/Installation-Instructions-for-Ubuntu-12.04-Precise)
