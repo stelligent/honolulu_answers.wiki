@@ -32,7 +32,7 @@ bundle install
 infrastructure/build_infrastructure_cloudformation.sh
 ```
 
-# Configuring Honolulu Answers Infrastructure and Application using VPC
+# Configuring for VPC
 
 * TBD
 
