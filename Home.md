@@ -3,7 +3,7 @@ Welcome to the honolulu_answers wiki!
 Creating the Honolulu stack with Cloudformation
 
 ## Setting up the Honolulu Answers application
-1. Create a new [AWS IAM user](https://console.aws.amazon.com/iam/) and download the access keys. This user should have Aministrator permissions.
+1. Create a new [AWS IAM user](https://console.aws.amazon.com/iam/) and download the access keys. This user should have Administrator permissions.
 2. Launch an Ubuntu 12.04 [EC2](https://console.aws.amazon.com/ec2) instance in AWS
 3. SSH into the Ubuntu 12.04 EC2 instance by clicking the checkbox next to the instance in the EC2 console, clicking the **Connect** button and following the instructions. 
 4. Export your AWS Access Keys from the AWS IAM user you created in step #1:
