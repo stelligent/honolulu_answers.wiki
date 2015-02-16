@@ -35,8 +35,9 @@ Docker setup job steps (Currently Manual):
 
 `cd pipeline/docker/`
 
-`docker build .`
+`docker build -t honolulu_answers/image .`
 
+`docker run -t -i honolulu_answers/image /bin/bash`
 
 
 
