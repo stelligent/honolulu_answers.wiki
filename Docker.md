@@ -11,3 +11,19 @@ When the Commit Job is run, it does a docker run where it grabs the latest honol
 
 **Launch Dev Environment**
 When the Launch Dev Environment job is run, it does a docker run where it grabs the latest honolulu answers docker image from your docker repository and launches it up on an EC2 instance for QA/Dev testing.
+
+
+
+
+Docker setup job steps (Currently Manual):
+
+sudo -i
+yum -y install git docker
+service docker start
+git clone https://github.com/stelligent/honolulu_answers.git
+cd honolulu_answers
+git checkout docker
+docker build .
+cd pipeline/docker/
+
+
