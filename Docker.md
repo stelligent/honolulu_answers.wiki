@@ -22,12 +22,21 @@ Docker setup job steps (Currently Manual):
 3. Follow commands:
 
 `sudo -i`
+
 `yum -y install git docker`
+
 `service docker start`
+
 `git clone https://github.com/stelligent/honolulu_answers.git`
+
 `cd honolulu_answers`
+
 `git checkout docker`
-`docker build .`
+
 `cd pipeline/docker/`
+
+`docker build .`
+
+
 
 
