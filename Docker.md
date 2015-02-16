@@ -17,13 +17,17 @@ When the Launch Dev Environment job is run, it does a docker run where it grabs 
 
 Docker setup job steps (Currently Manual):
 
-sudo -i
-yum -y install git docker
-service docker start
-git clone https://github.com/stelligent/honolulu_answers.git
-cd honolulu_answers
-git checkout docker
-docker build .
-cd pipeline/docker/
+1. Create EC2 instance in EC2 classic
+2. SSH into Ec2 Instance
+3. Follow commands:
+
+`sudo -i`
+`yum -y install git docker`
+`service docker start`
+`git clone https://github.com/stelligent/honolulu_answers.git`
+`cd honolulu_answers`
+`git checkout docker`
+`docker build .`
+`cd pipeline/docker/`
 
 
